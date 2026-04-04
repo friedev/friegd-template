@@ -1,3 +1,20 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+
+# Mono
+.mono/
+data_*/
+
+# Imported translations (automatically generated from CSV files)
+*.translation
+
+# Editor
+.vscode/
+
+# Exports
+bin/
+
+# Krita backups
+*~
+.*-autosave.kra
