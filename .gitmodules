@@ -1,0 +1,3 @@
+[submodule "lib/friegd"]
+	path = lib/friegd
+	url = git@github.com:friedev/friegd.git
