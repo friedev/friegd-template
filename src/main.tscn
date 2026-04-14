@@ -1,3 +1,21 @@
 [gd_scene format=3 uid="uid://c7usxhf8xnpmy"]
 
+[ext_resource type="Script" uid="uid://bmk2iwtfnnso0" path="res://src/main.gd" id="1_5q4o7"]
+[ext_resource type="PackedScene" uid="uid://bxjdf1p7ppmjr" path="res://src/ui/main_menu.tscn" id="1_eewff"]
+[ext_resource type="Script" uid="uid://3d0kjpxgiyth" path="res://src/world.gd" id="2_3cfgd"]
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_fyndt"]
+allow_unpress = true
+
 [node name="Main" type="Node" unique_id=528551687]
+script = ExtResource("1_5q4o7")
+
+[node name="World" type="Node2D" parent="." unique_id=613162577]
+script = ExtResource("2_3cfgd")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=583325082]
+
+[node name="MainMenu" parent="CanvasLayer" unique_id=654840502 instance=ExtResource("1_eewff")]
+submenu_button_group = SubResource("ButtonGroup_fyndt")
+
+[connection signal="play_pressed" from="CanvasLayer/MainMenu" to="." method="_on_main_menu_play_pressed"]

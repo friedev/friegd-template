@@ -1,0 +1,9 @@
+class_name World extends Node
+
+
+func _ready() -> void:
+	SignalBus.node_spawned.connect(_on_node_spawned)
+
+
+func _on_node_spawned(node: Node) -> void:
+	add_child(node)
