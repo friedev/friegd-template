@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cwphe6shyb58i" path="res://addons/friegd/src/ui/title_label.gd" id="2_43ek5"]
 [ext_resource type="Script" uid="uid://bjf4uvk2ono4a" path="res://src/ui/main_menu.gd" id="2_wb0q5"]
 [ext_resource type="Script" uid="uid://b3q5fgjev8gyo" path="res://addons/friegd/addons/maaacks_input_remapping/nodes/menus/options_menu/input/input_actions_list.gd" id="3_b3gwd"]
+[ext_resource type="Script" uid="uid://mhu3emkiuqm" path="res://addons/friegd/src/ui/dynamic_scroll_container.gd" id="3_im5xl"]
 [ext_resource type="Script" uid="uid://cqigj1uumknrp" path="res://addons/friegd/addons/maaacks_input_remapping/nodes/menus/options_menu/input/input_icon_mapper.gd" id="4_h3jgw"]
 [ext_resource type="PackedScene" uid="uid://bk0twed3ryxgx" path="res://addons/friegd/addons/maaacks_input_remapping/nodes/menus/options_menu/input/input_action_buttons.tscn" id="4_jqae5"]
 [ext_resource type="PackedScene" uid="uid://rasjftexmjht" path="res://addons/friegd/src/ui/options/fullscreen_option.tscn" id="4_qnfpr"]
@@ -841,16 +842,16 @@ layout_mode = 2
 layout_mode = 2
 
 [node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer/VBoxContainer2/ControlsMenu/PanelContainer/MarginContainer" unique_id=1057153067]
-custom_minimum_size = Vector2(560, 440)
+custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
 follow_focus = true
+script = ExtResource("3_im5xl")
+max_size = Vector2(400, 300)
+min_size = Vector2(400, 0)
 
 [node name="InputActionsList" type="GridContainer" parent="VBoxContainer/VBoxContainer2/ControlsMenu/PanelContainer/MarginContainer/ScrollContainer" unique_id=1957493589 node_paths=PackedStringArray("input_icon_mapper")]
 layout_mode = 2
 size_flags_horizontal = 3
-size_flags_vertical = 3
 columns = 2
 script = ExtResource("3_b3gwd")
 input_action_buttons_scene = ExtResource("4_jqae5")
