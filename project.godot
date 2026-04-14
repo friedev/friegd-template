@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 SignalBus="*uid://dyo2y5wj5twlo"
+Options="*uid://d0qlk0rxlmegj"
 
 [debug]
 
@@ -30,6 +31,10 @@ gdscript/warnings/unsafe_call_argument=1
 [dotnet]
 
 project/assembly_name="frieGD Template"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/friegd/plugin.cfg")
 
 [input]
 

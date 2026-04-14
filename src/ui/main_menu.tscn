@@ -2261,15 +2261,18 @@ alignment = 1
 
 [node name="SaveButton" type="Button" parent="VBoxContainer/VBoxContainer2/ControlsMenu/HBoxContainer" unique_id=633891095]
 layout_mode = 2
+tooltip_text = "Save options to the config file."
 text = "Save"
 
 [node name="LoadButton" type="Button" parent="VBoxContainer/VBoxContainer2/ControlsMenu/HBoxContainer" unique_id=1507136705]
 layout_mode = 2
-text = "Undo"
+tooltip_text = "Reload options from the config file, overwriting any unsaved changes."
+text = "Reload"
 
-[node name="RestoreDefaultsButton" type="Button" parent="VBoxContainer/VBoxContainer2/ControlsMenu/HBoxContainer" unique_id=1822254409]
+[node name="DefaultsButton" type="Button" parent="VBoxContainer/VBoxContainer2/ControlsMenu/HBoxContainer" unique_id=1822254409]
 layout_mode = 2
-text = "Restore Defaults"
+tooltip_text = "Reset all options to their default values."
+text = "Defaults"
 
 [node name="OptionsMenu" type="VBoxContainer" parent="VBoxContainer/VBoxContainer2" unique_id=2042605787]
 visible = false
@@ -2365,21 +2368,24 @@ key = "show_fps"
 layout_mode = 2
 text = "Show FPS"
 
-[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/VBoxContainer2/OptionsMenu" unique_id=931134284]
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/VBoxContainer2/OptionsMenu" unique_id=2085103408]
 layout_mode = 2
 alignment = 1
 
-[node name="SaveButton" type="Button" parent="VBoxContainer/VBoxContainer2/OptionsMenu/HBoxContainer" unique_id=268453669]
+[node name="SaveButton" type="Button" parent="VBoxContainer/VBoxContainer2/OptionsMenu/HBoxContainer" unique_id=835976115]
 layout_mode = 2
+tooltip_text = "Save options to the config file."
 text = "Save"
 
-[node name="LoadButton" type="Button" parent="VBoxContainer/VBoxContainer2/OptionsMenu/HBoxContainer" unique_id=1686717031]
+[node name="LoadButton" type="Button" parent="VBoxContainer/VBoxContainer2/OptionsMenu/HBoxContainer" unique_id=1793815541]
 layout_mode = 2
-text = "Undo"
+tooltip_text = "Reload options from the config file, overwriting any unsaved changes."
+text = "Reload"
 
-[node name="RestoreDefaultsButton" type="Button" parent="VBoxContainer/VBoxContainer2/OptionsMenu/HBoxContainer" unique_id=473304738]
+[node name="DefaultsButton" type="Button" parent="VBoxContainer/VBoxContainer2/OptionsMenu/HBoxContainer" unique_id=284916365]
 layout_mode = 2
-text = "Restore Defaults"
+tooltip_text = "Reset all options to their default values."
+text = "Defaults"
 
 [node name="CreditsMenu" type="PanelContainer" parent="VBoxContainer/VBoxContainer2" unique_id=1858878167]
 visible = false
@@ -2488,10 +2494,10 @@ script = ExtResource("7_x8sms")
 
 [connection signal="pressed" from="VBoxContainer/VBoxContainer2/ControlsMenu/HBoxContainer/SaveButton" to="." method="_on_save_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/VBoxContainer2/ControlsMenu/HBoxContainer/LoadButton" to="." method="_on_load_button_pressed"]
-[connection signal="pressed" from="VBoxContainer/VBoxContainer2/ControlsMenu/HBoxContainer/RestoreDefaultsButton" to="." method="_on_restore_defaults_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/VBoxContainer2/ControlsMenu/HBoxContainer/DefaultsButton" to="." method="_on_restore_defaults_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/VBoxContainer2/OptionsMenu/HBoxContainer/SaveButton" to="." method="_on_save_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/VBoxContainer2/OptionsMenu/HBoxContainer/LoadButton" to="." method="_on_load_button_pressed"]
-[connection signal="pressed" from="VBoxContainer/VBoxContainer2/OptionsMenu/HBoxContainer/RestoreDefaultsButton" to="." method="_on_restore_defaults_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/VBoxContainer2/OptionsMenu/HBoxContainer/DefaultsButton" to="." method="_on_restore_defaults_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/VBoxContainer2/Buttons/PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="toggled" from="VBoxContainer/VBoxContainer2/Buttons/ControlsButton" to="." method="_on_help_button_toggled"]
 [connection signal="toggled" from="VBoxContainer/VBoxContainer2/Buttons/OptionsButton" to="." method="_on_options_button_toggled"]
