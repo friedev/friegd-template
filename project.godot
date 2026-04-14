@@ -31,10 +31,6 @@ gdscript/warnings/unsafe_call_argument=1
 
 project/assembly_name="frieGD Template"
 
-[editor_plugins]
-
-enabled=PackedStringArray("res://addons/friegd/plugin.cfg")
-
 [input]
 
 move_left={
