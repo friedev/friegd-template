@@ -7,8 +7,9 @@
 [sub_resource type="ButtonGroup" id="ButtonGroup_5q4o7"]
 allow_unpress = true
 
-[node name="Main" type="Node" unique_id=528551687]
+[node name="Main" type="Node" unique_id=528551687 node_paths=PackedStringArray("main_menu")]
 script = ExtResource("1_5q4o7")
+main_menu = NodePath("CanvasLayer/MainMenu")
 
 [node name="World" type="Node2D" parent="." unique_id=613162577]
 script = ExtResource("2_3cfgd")
