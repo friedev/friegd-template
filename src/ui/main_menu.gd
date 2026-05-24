@@ -1,4 +1,5 @@
-class_name MainMenu extends Control
+class_name MainMenu
+extends Control
 
 signal play_pressed
 

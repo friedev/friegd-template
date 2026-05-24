@@ -1,5 +1,5 @@
-class_name World extends Node
-
+class_name World
+extends Node
 
 func _ready() -> void:
 	SignalBus.node_spawned.connect(_on_node_spawned)

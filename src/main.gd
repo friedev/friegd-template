@@ -1,6 +1,8 @@
-class_name Main extends Node
+class_name Main
+extends Node
 
 @export var main_menu: MainMenu
+
 
 func _ready() -> void:
 	Options.setup()
