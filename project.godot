@@ -12,6 +12,7 @@ config_version=5
 
 config/name="frieGD Template"
 config/version="0.1.0-dev"
+config/tags=PackedStringArray("template")
 run/main_scene="uid://c7usxhf8xnpmy"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
