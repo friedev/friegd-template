@@ -9,12 +9,5 @@ data_*/
 # Imported translations (automatically generated from CSV files)
 *.translation
 
-# Editor
-.vscode/
-
 # Exports
 bin/
-
-# Krita backups
-*~
-.*-autosave.kra
